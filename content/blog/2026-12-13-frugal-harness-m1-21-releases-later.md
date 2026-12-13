@@ -7,7 +7,9 @@ category: "technical"
 summary: "I reran the same graded task on Claude Code 2.1.332, three weeks and 21 releases after the first capture, and diffed the requests. The structure and cache layout didn't change. About 10k characters of tool policy moved out of the shared cache, a privacy rule was added, one of my own inferences was undone, and a leftover file contaminated the rerun."
 ---
 
-[Placeholder for Alex's reflections - please add your personal thoughts about this work session, what motivated it, challenges faced, or lessons learned before publishing]
+It was interesting to research how Anthropic updated the system prompt for Claude Code over numerous releases. It seems like they're trying to get more specific in defining when a user or an agent is taking actions...
+
+I've been slower than I wanted in working through the course material, but one advantage is getting to see how quickly things change when agents are responsible for writing, reviewing, and committing all the code... making it more challenging for any individual human (especially one not directly employed or working full time on the coding harness) to deeply understand what's under the hood... which actually makes this exercise even more important! With tools to keep this all automated, it could be possible to stay more consistent and make best use of the exact versions of these code harnesses moving forward...
 
 ## Technical Details
 
